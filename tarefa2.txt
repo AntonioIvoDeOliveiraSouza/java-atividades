@@ -1,0 +1,55 @@
+Análise: // Classe 2 - Retangulo
+
+Nome da classe principal: Retangulo
+
+Atributos:
+* largura - double
+* altura - double
+
+Métodos:
+* double area() - double
+Parâmetros: Sem parâmetros
+
+* double perimetro() - double
+Parâmetros: Sem parâmetros
+
+* double diagonal() - double
+Parâmetros: Sem parâmetros
+
+* void redimensionar(double fator) - void
+Parâmetros: fator: double
+
+* void redimensionar(double novaLarg, double novaAlt) - void (sobrecarga de método)
+Parâmetros: novaLarg: double, novaAlt: double
+
+Objetos criados em class TesteB {}:
+
+* Retangulo r1 = new Retangulo(); - tipo Retangulo
+* Retangulo r2 = new Retangulo(4); - tipo Retangulo
+* Retangulo r3 = new Retangulo(3, 6); - tipo Retangulo
+
+Construtores (assinaturas e relação objeto - construtor):
+Construtores declarados em Retangulo:
+* Retangulo()
+* Retangulo(double lado)
+* Retangulo(double largura, double altura)
+
+Usados em main:
+* r1 - Retangulo()
+* r2 - Retangulo(double)
+* r3 - Retangulo(double, double)
+
+Sobrecarga (onde e assinaturas):
+Construtores: Ocorre sobrecarga: Retangulo(), Retangulo(double lado), e Retangulo(double largura, double altura).
+
+Métodos: Ocorre sobrecarga. redimensionar - duas assinaturas: 
+* redimensionar(double fator) e redimensionar(double novaLarg, double novaAlt).
+
+Chamadas específicas que ilustram sobrecarga:
+* r2.redimensionar(0.5); (chama a versão com um parâmetro double)
+* r3.redimensionar(10, 2); (chama a versão com dois parâmetros double)
+
+Resultados esperados (forma):
+* System.out.println("r1 area=" + r1.area()); - String "r1 area=" + um valor double (calculado sobre r1, que é 1x1).
+* System.out.println("r2 perimetro=" + r2.perimetro()); - String "r2 perimetro=" + um valor double (calculado sobre r2, que foi criado como 4x4 e depois redimensionado com fator 0.5, tornando-se 2x2).
+* System.out.println("r3 diagonal=" + r3.diagonal()); - String "r3 diagonal=" + um valor double (calculado sobre r3, que foi criado como 3x6 e depois redimensionado para 10x2).
